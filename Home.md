@@ -1,3 +1,4 @@
+# Planned Features
 ## Given a date, determine the season and the weather for that date.
 *  save this information, so that the next time the program is opened, the data is saved
 *  within 1 week, limit the weather variance to up or down 2 categories, with the exception of an unusual phenomena
